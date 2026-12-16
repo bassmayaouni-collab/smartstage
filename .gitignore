@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Generated files
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Git
+.git/
+
+# Logs
+*.log
